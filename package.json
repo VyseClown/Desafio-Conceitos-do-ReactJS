@@ -3,11 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "axios": "^0.19.2",
-    "axios-mock-adapter": "^1.18.1",
+    "axios": "^1.23.0",
+    "axios-mock-adapter": "^2.1.0",
     "react": "^16.13.1",
     "react-dom": "^16.13.1",
-    "react-scripts": "3.4.1"
+    "react-scripts": "^5.0.1"
   },
   "scripts": {
     "start": "react-scripts start",
@@ -31,5 +31,19 @@
     "@testing-library/jest-dom": "^5.3.0",
     "@testing-library/react": "^10.0.2",
     "@testing-library/user-event": "^7.1.2"
+  },
+  "overrides": {
+    "@tootallnate/once": "^3.0.1",
+    "css-what": "^8.1.0",
+    "domutils": "^4.1.2",
+    "nth-check": "^3.0.1",
+    "postcss": "^8.5.35",
+    "serialize-javascript": "^7.1.7",
+    "svgo": "^4.1.0",
+    "underscore": "^1.13.9",
+    "uuid": "^14.0.3",
+    "webpack-dev-middleware": "^8.10.0",
+    "webpack-dev-server": "^6.4.1",
+    "websocket-driver": "^0.8.3"
   }
 }
